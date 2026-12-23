@@ -54,6 +54,7 @@ Requires: cookbook-grr
 Requires: cookbook-rb-license
 Requires: cookbook-rb-netflow2kafka
 Requires: cookbook-rb-sflow2kafka
+Requires: cookbook-rb-syslog2kafka
 
 Obsoletes: cookbook-mongodb
 Obsoletes: cookbook-cron
